@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CycleGuard Routine Widget</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563EB;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --card: #18181b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    .lang-btns {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    h2 { font-size: 17px; margin: 24px 0 8px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    a { color: var(--accent); text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div class="brand">CycleGuard Routine Widget</div>
+      <div class="lang-btns">
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+        <button id="btn-es" onclick="setLang('es')">Español</button>
+      </div>
+    </div>
+
+    <!-- Japanese -->
+    <section data-lang="ja">
+      <span class="badge">データ収集ゼロ・100% オンデバイス処理</span>
+      <h1>プライバシーポリシー</h1>
+      <p>最終更新日: 2026年11月30日</p>
+
+      <h2>1. 基本方針（データ収集ゼロ設計）</h2>
+      <p>CycleGuard Routine Widget（以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本アプリはアカウント登録・位置情報取得・外部自治体API通信を一切行わず、登録したルーティン周期や交換履歴を開発者のサーバーや外部クラウドへ送信・保存・共有することはありません。</p>
+
+      <h2>2. ローカルデータとウィジェット連携</h2>
+      <ul>
+        <li>ゴミ出し周期・コンタクト交換日・フィルター交換記録等のデータは、すべてお使いの端末内のローカル領域およびApp Group（ウィジェット表示用共有ストレージ）にのみ保存されます。</li>
+        <li>通知機能を有効にした場合も、端末内のローカル通知のみを使用し、外部プッシュサーバーへ端末識別子等を送信することはありません。</li>
+      </ul>
+
+      <h2>3. 収集する情報と解析ツール</h2>
+      <p>本アプリは、個人を特定できる情報、行動履歴、広告識別子（IDFA等）、クラッシュトラッキングのための第三者広告SDKを一切利用していません。</p>
+
+      <h2>4. アプリ内課金（In-App Purchase）</h2>
+      <p>PROプランの購入および購入履歴の復元処理は、Apple Inc.（App Store）および課金管理基盤 RevenueCat を通じて安全なストア標準メカニズムにより処理されます。開発者がユーザーのクレジットカード情報等にアクセスすることはありません。</p>
+
+      <h2>5. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問は、<a href="./index.html">サポートページ</a>または下記メールアドレスまでお問い合わせください。</p>
+      <p><strong>連絡先:</strong> <a data-support-email href="mailto:ryuya.dev.apps@gmail.com">ryuya.dev.apps@gmail.com</a></p>
+    </section>
+
+    <!-- English -->
+    <section data-lang="en">
+      <span class="badge">Zero Data Collection • 100% On-Device</span>
+      <h1>Privacy Policy</h1>
+      <p>Last Updated: November 30, 2026</p>
+
+      <h2>1. Overview (Zero Data Collection)</h2>
+      <p>CycleGuard Routine Widget ("the App") is engineered with privacy first. The App requires no user account, never requests location permissions, never connects to municipality databases, and never collects, transmits, stores, or sells your schedules or personal information to any external server.</p>
+
+      <h2>2. Local Storage, Widgets &amp; Notifications</h2>
+      <ul>
+        <li>Your routine cycles, replacement dates, and history logs are stored strictly on your device and within your local iOS App Group solely to render your Lock Screen and Home Screen widgets.</li>
+        <li>Optional reminder notifications are scheduled locally on your device without remote push servers.</li>
+        <li>All calculations occur 100% on-device and work completely offline.</li>
+      </ul>
+
+      <h2>3. Analytics &amp; Advertising</h2>
+      <p>The App contains no third-party advertising SDKs, no behavioral analytics trackers, and does not access your Advertising Identifier (IDFA).</p>
+
+      <h2>4. In-App Purchases</h2>
+      <p>Purchases and subscription restorations are processed securely through Apple App Store and RevenueCat. The developer never receives or stores your payment card details.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please visit our <a href="./index.html">Support Center</a> or contact us by email at:</p>
+      <p><strong>Email:</strong> <a data-support-email href="mailto:ryuya.dev.apps@gmail.com">ryuya.dev.apps@gmail.com</a></p>
+    </section>
+
+    <!-- Spanish -->
+    <section data-lang="es">
+      <span class="badge">Cero Recopilación de Datos • 100% Local</span>
+      <h1>Política de Privacidad</h1>
+      <p>Última actualización: 30 de noviembre de 2026</p>
+
+      <h2>1. Principio General</h2>
+      <p>CycleGuard Routine Widget ("la App") está diseñada para proteger tu privacidad. No requiere registro, no solicita acceso a tu ubicación y jamás recopila, sube ni comparte tus rutinas en servidores externos.</p>
+
+      <h2>2. Almacenamiento Local y Widgets</h2>
+      <ul>
+        <li>Tus ciclos, fechas de reemplazo e historial se guardan únicamente en tu dispositivo y en el grupo local de la app (App Group) para mostrar tus widgets.</li>
+        <li>Los recordatorios opcionales utilizan notificaciones locales del sistema y funcionan completamente sin conexión.</li>
+      </ul>
+
+      <h2>3. Publicidad y Seguimiento</h2>
+      <p>La App no incluye anuncios ni rastreadores de terceros.</p>
+
+      <h2>4. Compras dentro de la App</h2>
+      <p>Las compras y restauraciones de PRO se procesan de forma segura mediante Apple App Store y RevenueCat. El desarrollador nunca accede a tus datos bancarios.</p>
+
+      <h2>5. Contacto</h2>
+      <p>Si tienes dudas sobre esta política, visita nuestro <a href="./index.html">Centro de Soporte</a> o escríbenos a: <a data-support-email href="mailto:ryuya.dev.apps@gmail.com">ryuya.dev.apps@gmail.com</a></p>
+    </section>
+
+    <div class="footer">
+      <span>&copy; 2026 CycleGuard Routine Widget. All rights reserved.</span>
+      <a href="./index.html">Support &amp; FAQ</a>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      ['ja', 'en', 'es'].forEach(function (code) {
+        var btn = document.getElementById('btn-' + code);
+        if (btn) btn.classList.toggle('active', code === lang);
+      });
+    }
+    (function init() {
+      var nav = (navigator.language || 'en').toLowerCase();
+      if (nav.startsWith('ja')) setLang('ja');
+      else if (nav.startsWith('es')) setLang('es');
+      else setLang('en');
+    })();
+  </script>
+</body>
+</html>

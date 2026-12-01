@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — CycleGuard Routine Widget</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563EB;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --card: #18181b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #27272a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    .lang-btns {
+      display: flex;
+      gap: 8px;
+    }
+    button {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    h2 { font-size: 18px; margin: 28px 0 10px; }
+    h3 { font-size: 15px; margin: 18px 0 6px; color: var(--text); }
+    p, li { color: var(--muted); font-size: 15px; margin: 0 0 10px; }
+    a { color: var(--accent); text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .contact-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0 24px;
+    }
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 14px;
+    }
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <div class="brand">CycleGuard Routine Widget</div>
+      <div class="lang-btns">
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+        <button id="btn-es" onclick="setLang('es')">Español</button>
+      </div>
+    </div>
+
+    <!-- Japanese -->
+    <section data-lang="ja">
+      <span class="badge">公式サポート &amp; よくある質問 • 100% オンデバイス</span>
+      <h1>サポートセンター</h1>
+      <p>最終更新日: 2026年11月30日</p>
+      <p><strong>CycleGuard Routine Widget</strong> をご利用いただきありがとうございます。ゴミ出し・コンタクト交換・フィルター周期のウィジェット設定や購入・復元に関するご質問は、下記サポート窓口までお問い合わせください。</p>
+
+      <div class="contact-card">
+        <h3>メールサポート窓口</h3>
+        <p>連絡先: <a data-support-email href="mailto:ryuya.dev.apps@gmail.com">ryuya.dev.apps@gmail.com</a></p>
+        <p>※ 原則として2営業日以内に返信いたします。iOSバージョンとご利用端末名を添えていただくとスムーズです。</p>
+      </div>
+
+      <h2>よくある質問（FAQ）</h2>
+
+      <div class="faq-item">
+        <h3>Q1. ルーティン予定や位置情報は外部サーバーに送信されますか？</h3>
+        <p>いいえ。CycleGuard Routine Widget は位置情報権限も自治体データベース通信も使用しません。すべての周期計算・リマインダー・ウィジェット連携はお使いの端末内およびApp Group共有領域だけで完結します。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q2. ロック画面やホーム画面にウィジェットを追加する方法は？</h3>
+        <p>ロック画面またはホーム画面を長押しして「カスタマイズ」または「＋」をタップし、「CycleGuard」を検索して円形・長方形・インライン（ロック画面）またはSmall/Medium（ホーム画面）を追加してください。アプリ内で「同期」を押すと最新スケジュールが即時反映されます。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q3. 機種変更後にPROプラン（買い切り・年額）を復元するには？</h3>
+        <p>購入時と同じApple IDでApp Storeにサインインした状態で、アプリ内の「設定」タブまたはアップグレード画面にある「購入を復元する」をタップしてください。追加料金なしで即座にPRO状態が復元されます。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q4. 年額プランや7日間無料トライアルの解約・確認方法は？</h3>
+        <p>iOSの「設定」アプリ &gt; ご自身の名前（Apple ID） &gt; 「サブスクリプション」からいつでも確認・解約できます。無料トライアルまたは現在の購読期間終了の24時間前までに解約すれば、次回以降の請求は発生しません。</p>
+      </div>
+
+      <div class="links-row">
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">利用規約（Apple 標準 EULA）</a>
+      </div>
+    </section>
+
+    <!-- English -->
+    <section data-lang="en">
+      <span class="badge">Official Support &amp; FAQ • 100% On-Device</span>
+      <h1>Support Center</h1>
+      <p>Last Updated: November 30, 2026</p>
+      <p>Thank you for using <strong>CycleGuard Routine Widget</strong>. For help with recurring schedules, Lock Screen widgets, or billing questions, please reach out directly via email below.</p>
+
+      <div class="contact-card">
+        <h3>Direct Email Support</h3>
+        <p>Email: <a data-support-email href="mailto:ryuya.dev.apps@gmail.com">ryuya.dev.apps@gmail.com</a></p>
+        <p>We typically respond within 1–2 business days. Including your device model and iOS version helps us assist you faster.</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+
+      <div class="faq-item">
+        <h3>Q1. Are my routine schedules or location ever uploaded to a server?</h3>
+        <p>No. CycleGuard Routine Widget never requests location permissions, never queries external municipality databases, and never uploads your schedules. All cycle calculations, local notifications, and widget timelines run 100% on your device.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q2. How do I add CycleGuard to my iPhone Lock Screen or Home Screen?</h3>
+        <p>Long-press your Lock Screen (Customize) or Home Screen (+), search for "CycleGuard", and choose Circular, Rectangular, Inline, Small, or Medium. Tap Sync inside the app anytime to refresh your widget timeline immediately.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q3. How do I restore my PRO purchase on a new device?</h3>
+        <p>Make sure you are signed in with the same Apple ID used for the original purchase, open the App's Settings or Upgrade screen, and tap "Restore Purchases".</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q4. How do I manage or cancel my Annual Subscription or 7-day Free Trial?</h3>
+        <p>Open iOS Settings &gt; your Apple ID name &gt; Subscriptions. Cancel at least 24 hours before the end of your 7-day free trial or current 1-year billing period to avoid renewal charges.</p>
+      </div>
+
+      <div class="links-row">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use (Apple Standard EULA)</a>
+      </div>
+    </section>
+
+    <!-- Spanish -->
+    <section data-lang="es">
+      <span class="badge">Soporte Oficial y Preguntas Frecuentes • 100% Local</span>
+      <h1>Centro de Soporte</h1>
+      <p>Última actualización: 30 de noviembre de 2026</p>
+      <p>Gracias por usar <strong>CycleGuard Routine Widget</strong>. Si necesitas ayuda con tus ciclos, widgets o compras, escríbenos directamente.</p>
+
+      <div class="contact-card">
+        <h3>Contacto de Soporte</h3>
+        <p>Correo: <a data-support-email href="mailto:ryuya.dev.apps@gmail.com">ryuya.dev.apps@gmail.com</a></p>
+        <p>Respondemos habitualmente en 1–2 días hábiles.</p>
+      </div>
+
+      <h2>Preguntas Frecuentes (FAQ)</h2>
+
+      <div class="faq-item">
+        <h3>1. ¿Mis rutinas o ubicación se envían a algún servidor?</h3>
+        <p>No. CycleGuard no solicita permiso de ubicación ni envía tus ciclos a ningún servidor. Todo el cálculo y las notificaciones locales funcionan 100% en tu dispositivo.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>2. ¿Cómo añado el widget a la pantalla de bloqueo o inicio?</h3>
+        <p>Mantén pulsada la pantalla de bloqueo o de inicio, busca «CycleGuard» y elige el formato circular, rectangular, en línea, pequeño o mediano.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>3. ¿Cómo restauro mi compra PRO en otro dispositivo?</h3>
+        <p>Con el mismo Apple ID de la compra original, abre Ajustes en la app y pulsa «Restaurar compras».</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>4. ¿Cómo cancelo la suscripción anual o la prueba gratuita de 7 días?</h3>
+        <p>Ve a Ajustes de iOS &gt; tu Apple ID &gt; Suscripciones. Cancela al menos 24 horas antes de que finalice la prueba gratuita o el periodo anual actual.</p>
+      </div>
+
+      <div class="links-row">
+        <a href="./privacy.html">Política de Privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Términos de Uso (EULA de Apple)</a>
+      </div>
+    </section>
+
+    <div class="footer">
+      &copy; 2026 CycleGuard Routine Widget. All rights reserved.
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      ['ja', 'en', 'es'].forEach(function (code) {
+        var btn = document.getElementById('btn-' + code);
+        if (btn) btn.classList.toggle('active', code === lang);
+      });
+    }
+    (function init() {
+      var nav = (navigator.language || 'en').toLowerCase();
+      if (nav.startsWith('ja')) setLang('ja');
+      else if (nav.startsWith('es')) setLang('es');
+      else setLang('en');
+    })();
+  </script>
+</body>
+</html>
